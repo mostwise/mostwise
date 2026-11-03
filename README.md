@@ -2,7 +2,7 @@
        _-_
     /~~   ~~\
  /~~         ~~\         dylan s.
-{               }        14 years old
+{               }        15 years old
  \  _-     -_  /         high school sophomore
    ~  \\ //  ~           <3 typescript
 _- -   | | _- _          @WickedSoftworks Founder/CEO
