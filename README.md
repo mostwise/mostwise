@@ -1,11 +1,11 @@
 ```typescript
        _-_
     /~~   ~~\
- /~~         ~~\         dylan s.
-{               }        15 years old
- \  _-     -_  /         high school sophomore
-   ~  \\ //  ~           <3 typescript
-_- -   | | _- _          @WickedSoftworks Founder/CEO
-  _ -  | |   -_          @imsoftaspowder  Discord
+ /~~         ~~\         
+{               }        dylan s.
+ \  _-     -_  /         <3 typescript
+   ~  \\ //  ~           @WickedSoftworks Founder/CEO
+_- -   | | _- _          @imsoftaspowder  Discord
+  _ -  | |   -_         
       // \\
 ```
